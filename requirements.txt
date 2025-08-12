@@ -1,0 +1,7 @@
+langchain
+langchain-google-genai
+pinecone-client
+unstructured
+bs4
+html2text
+requests
